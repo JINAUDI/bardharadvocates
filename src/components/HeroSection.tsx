@@ -35,14 +35,7 @@ const HeroSection = ({ onNavigate }: HeroSectionProps) => {
             Three Generations of Unwavering Commitment to Justice in Rajasthan
           </p>
 
-          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center pt-8">
-            <Button
-              size="lg"
-              onClick={() => onNavigate("practice")}
-              className="bg-gradient-to-r from-primary to-accent text-primary-foreground hover:opacity-90 shadow-[var(--shadow-glow)] text-lg px-8 py-6"
-            >
-              Explore Our Expertise
-            </Button>
+          <div className="flex justify-center items-center pt-8">
             <Button
               size="lg"
               variant="outline"
