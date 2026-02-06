@@ -18,7 +18,6 @@ const Navigation = ({ activeSection, onNavigate }: NavigationProps) => {
     { id: "team", label: "Our Team", route: null },
     { id: "legal-solutions", label: "Legal Solutions", route: "/legal-solutions" },
     { id: "clients", label: "Our Clients", route: "/our-clients" },
-    { id: "judgments", label: "Judgments", route: null },
   ];
 
   // Mobile-only nav items (none currently)
